@@ -11,3 +11,4 @@ Threads/core: 8
 Threads óptimos: 130 (0.24seg)
 ```
 
+![grafica_actividad1p5](https://user-images.githubusercontent.com/38736789/131407514-aca2ef65-fa9c-4bbb-a269-b4e9c3cb3cb5.PNG)
